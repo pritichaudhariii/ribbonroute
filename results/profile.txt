@@ -1,0 +1,19 @@
+macOS sample, 1 ms interval, 1 s window, Apple M2: ribbonroute --size 256 --buses 30 --obstacles 600
+
+index: linear
+Sort by top of stack, same collapsed (when >= 5):
+        rr::LinearIndex::query(int, int, int, int, int) const          800
+        rr::Router::search_and_commit(int)          16
+        rr::Router::cover(int, int, int, int, int)          14
+        rr::Router::search(int)::'lambda'(rr::Router::State, double)::operator()(rr::Router::State, double) const          8
+        rr::Router::search(int)::'lambda'(rr::Router::State const&, double, unsigned int)::operator()(rr::Router::State const&, double, unsigned int) const          5
+
+
+index: interval
+Sort by top of stack, same collapsed (when >= 5):
+        rr::IntervalIndex::query(int, int, int, int, int) const          239
+        rr::Router::search_and_commit(int)          228
+        rr::Router::search(int)::'lambda'(rr::Router::State, double)::operator()(rr::Router::State, double) const          113
+        rr::Router::search(int)::'lambda'(rr::Router::State const&, double, unsigned int)::operator()(rr::Router::State const&, double, unsigned int) const          65
+        rr::Router::cover(int, int, int, int, int)          57
+

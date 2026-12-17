@@ -1,0 +1,52 @@
+Part 1: 30 designs, 64x64, 4 layers, 8 buses of 4 bits, 14 obstacles, seeds 1-30
+
+seed | per-bit: routed broken wire vias | ribbon: routed broken wire vias
+   1 | 8 6 1970 80 | 8 0 2008 128
+   2 | 8 5 1898 74 | 8 0 1984 120
+   3 | 8 6 1864 98 | 7 0 1608 136
+   4 | 8 6 1870 80 | 8 0 1956 144
+   5 | 8 8 1884 94 | 8 0 2108 144
+   6 | 8 7 2022 96 | 6 0 1740 112
+   7 | 8 8 1854 86 | 8 0 1912 120
+   8 | 8 8 1968 84 | 7 0 1864 120
+   9 | 8 6 1740 68 | 8 0 1828 112
+  10 | 8 4 1876 72 | 8 0 1872 120
+  11 | 8 8 2088 84 | 7 0 1888 136
+  12 | 8 7 1684 82 | 8 0 1684 120
+  13 | 8 7 1738 98 | 6 0 1288 104
+  14 | 8 7 1926 86 | 8 0 1988 136
+  15 | 8 6 1908 94 | 8 0 1904 144
+  16 | 8 6 1544 64 | 7 0 1360 96
+  17 | 8 7 1862 80 | 8 0 1876 120
+  18 | 8 5 1714 78 | 8 0 1712 128
+  19 | 8 5 1500 70 | 8 0 1548 96
+  20 | 8 5 1980 68 | 8 0 2060 104
+  21 | 8 7 1934 72 | 8 0 2152 104
+  22 | 8 8 1626 96 | 7 0 1404 104
+  23 | 8 8 1804 84 | 8 0 1828 120
+  24 | 8 7 1664 78 | 8 0 1664 80
+  25 | 8 7 1622 80 | 8 0 1760 128
+  26 | 8 7 1856 64 | 8 0 1904 112
+  27 | 8 7 1712 82 | 8 0 1780 144
+  28 | 8 5 1466 68 | 7 0 1292 56
+  29 | 8 5 2240 84 | 8 0 2240 144
+  30 | 8 8 1744 92 | 8 0 1784 136
+
+                                                per-bit     ribbon
+buses fully routed, of 240                          240        230
+designs fully routed, of 30                          30         22
+buses with a topology break                         196          0
+designs with a topology break                        30          0
+wirelength, 22 designs both completed             40242      41552
+vias, same designs                                 1748       2704
+rule violations found by the checker                  0          0
+
+Part 2: ribbon mode, 256x256, 30 buses of 4 bits, 600 obstacles, seed 1
+buses routed      29 of 30
+spacing queries   38843371
+linear scan       36.76 s
+interval index    1.88 s
+speedup           19.6x
+identical routes  yes
+
+conclusions hold: yes

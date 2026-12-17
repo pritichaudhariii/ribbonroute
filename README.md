@@ -4,6 +4,13 @@ A small bus router in C++17 for multi-layer track grids with obstacles and per-l
 It moves every bit of a bus as one ribbon, so all bits take the same layers and the same turns.
 All designs are simulated: they come from a seeded generator, not from a real chip or a process kit.
 
+| Each bit on its own | One ribbon per bus |
+|---|---|
+| ![Per-bit routing of design 2](results/seed2-per-bit.svg) | ![Ribbon routing of design 2](results/seed2-ribbon.svg) |
+
+The same generated design (seed 2), 8 buses of 4 bits. Both modes route all 8 buses. On the left the
+bits of 5 buses take different shapes; on the right none do.
+
 ## The problem and the fix
 
 Buses are usually matched: every bit should see the same layers, turns and vias. Routing each bit
@@ -39,8 +46,6 @@ Per-track sorted intervals answer the same question from the few tracks that mat
 
 Both runs produce identical routes: 29 of 30 buses, one reported unrouted. Numbers are from
 `./build/rr_experiment` on an Apple M2 laptop, single run, saved in `results/experiment.txt`.
-
-`results/seed2-per-bit.svg` and `results/seed2-ribbon.svg` show the same design in both modes.
 
 ## How it works
 

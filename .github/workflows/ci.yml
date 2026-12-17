@@ -1,0 +1,22 @@
+name: ci
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - run: cmake -S . -B build
+      - run: cmake --build build -j4
+      - run: ctest --test-dir build --output-on-failure -j4
+      - run: ./build/rr_experiment --check
+  sanitizers:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - run: cmake -S . -B build -DCMAKE_BUILD_TYPE=RelWithDebInfo -DRR_SANITIZE=ON
+      - run: cmake --build build -j4
+      - run: ctest --test-dir build --output-on-failure -j4
